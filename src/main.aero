@@ -1,0 +1,14 @@
+# src/main.aero
+game.title = "Aronnax Development Environment"
+
+engine.loop:
+    canvas.clear(25)
+    
+    # Render Workspace UI Frame
+    ui.panel(10, 10, 300, 700, "Project Explorer")
+    ui.panel(320, 10, 950, 500, "Code Editor Viewport")
+    ui.panel(320, 520, 950, 190, "Compiler Terminal Diagnostic Output")
+    
+    # Direct click action blocks are now fully parsed and linked!
+    ui.button(40, 50, 240, 40, "Trigger Desktop Build"):
+        canvas.clear(80) # Instantly executes when clicked!
